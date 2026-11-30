@@ -2,7 +2,7 @@
 
 This repository contains Python-based models for analysing the behavioural characteristics of **Non-Maturity Deposits (NMDs)** within an ALM and IRRBB framework.
 
-The project is organised into two complementary modules:
+The repository is organised into two complementary models:
 
 ## Customer Rate Model
 
